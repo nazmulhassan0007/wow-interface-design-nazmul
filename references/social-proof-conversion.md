@@ -1,0 +1,9 @@
+# Testimonial, Client logo, Stats, Awards, FAQ, CTA, Newsletter
+- **Testimonial 01**: left narrow column with eyebrow "Our Client Speaks ↱"; right: large 28-32px quote in black, author row (avatar, name, grey role) and circular prev/next arrows (inactive grey, active black). One quote at a time.
+- **Client logo 01** (verified): centered statement headline ("Trusted by Global Companies Who Used Our Solutions...") with pill "Our Top Partners" and black CTA; app/brand icons are scattered around the whole canvas as soft, faded, slightly rotated tiles that fade out toward the center.
+- **Stats 01**: centered H2 + small black CTA; below, 3 rows divided by hairlines: big number left ("124k+" with grey label under), explanatory paragraph right. Numbers 40-56px, plus signs/units kept.
+- **Awards 01** (verified): small pill "Awards", two-tone H2 ("Our Proud" grey + "Achievements." black); list of 4 rows split by hairlines: left = award title + year (small), middle = event name in caps + 2-line grey description, right = diagonal arrow icon. The active/hover row becomes a dark image-backed band with white text.
+- **FAQ 01**: left sticky column with 2-line H2, small helper text and "Contact Sales" button; right accordion of white rounded rows with +/- circle icons, first item open, answers grey 14px. 5-7 questions.
+- **CTA 01**: split card; left: logo mark, H1-size headline (2 lines), 3 check-list bullets, black CTA + rating line (star 4.7/5), small logo row; right: full-bleed photo with slider dots. Alt: centered headline on dark panel with 1 button.
+- **Newsletter 01** (verified): one grey rounded panel; centered 2-line headline, 1-line sub, inline white input + black "Subscribe Now ->" pill, avatar stack with "10K+ People Already joined"; 4 circular portrait photos float at the panel corners at different sizes.
+- Rules: proof near the decision point; real numbers; one CTA per block.
